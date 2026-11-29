@@ -1,0 +1,15 @@
+{
+  "serial_port": "/dev/ttyAMA0",
+  "audio_device": "sndrpigooglevoi",
+  "aplay_device": "plughw:CARD=sndrpigooglevoi,DEV=0",
+  "mic_channels": 2,
+  "whisper_model": "small",
+  "llm_url": "http://127.0.0.1:8080/v1/chat/completions",
+  "persona_file": "persona.md",
+  "piper_voice": "voices/meine_stimme.onnx",
+  "piper_rate": 22050,
+  "speech_speed": 1.0,
+  "greetings": ["Hallo Mama, ich bin wach.", "Da bin ich wieder. Schön, dich zu sehen."],
+  "welcome_back": ["Hey, schön, dass du da bist!", "Na, wie war dein Tag?"],
+  "good_night": "Gute Nacht, Mama. Schlaf schön. Ich mach dir noch ein paar Sterne an."
+}

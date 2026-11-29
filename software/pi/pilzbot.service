@@ -1,0 +1,16 @@
+[Unit]
+Description=PilzBot Gehirn
+After=pilz-llm.service sound.target
+Wants=pilz-llm.service
+
+[Service]
+User=__USER__
+WorkingDirectory=__DIR__
+ExecStartPre=/bin/sleep 5
+ExecStart=__DIR__/venv/bin/python __DIR__/pilzbot.py
+Restart=always
+RestartSec=5
+SupplementaryGroups=audio dialout
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,295 @@
+{
+ "01_Stiel": {
+  "teile": {
+   "Stiel": {
+    "tris": 1597596,
+    "nonmanifold_edges": 190,
+    "volume_cm3": 137.6,
+    "bbox": [
+     -65.2,
+     -65.2,
+     0.0,
+     65.2,
+     65.2,
+     126.0
+    ]
+   },
+   "Stiel_Baeckchen": {
+    "tris": 8016,
+    "nonmanifold_edges": 8,
+    "volume_cm3": 0.3,
+    "bbox": [
+     -47.4,
+     -51.5,
+     49.9,
+     47.4,
+     -40.9,
+     59.3
+    ]
+   },
+   "Stiel_Mund": {
+    "tris": 2140,
+    "nonmanifold_edges": 4,
+    "volume_cm3": 0.1,
+    "bbox": [
+     -12.2,
+     -64.4,
+     60.0,
+     12.3,
+     -61.8,
+     68.4
+    ]
+   }
+  },
+  "groesse_mm": [
+   130.4,
+   130.4,
+   126.0
+  ],
+  "passt_A1mini": true,
+  "hinweis": "PLA/PETG creme; Bäckchen rosa, Mund dunkelbraun (AMS) – kopfüber, ohne Stützen"
+ },
+ "02_Hut": {
+  "teile": {
+   "Hut": {
+    "tris": 1313576,
+    "nonmanifold_edges": 86,
+    "volume_cm3": 108.9,
+    "bbox": [
+     -85.0,
+     -85.0,
+     0.0,
+     85.0,
+     85.0,
+     86.0
+    ]
+   },
+   "Hut_Punkte": {
+    "tris": 138372,
+    "nonmanifold_edges": 103,
+    "volume_cm3": 9.1,
+    "bbox": [
+     -64.7,
+     -69.7,
+     37.2,
+     79.9,
+     72.5,
+     85.4
+    ]
+   }
+  },
+  "groesse_mm": [
+   170.0,
+   170.0,
+   86.0
+  ],
+  "passt_A1mini": true,
+  "hinweis": "Hut: transparentes/rotes PETG (leuchtet), Punkte: weiß – Rand nach unten, Baumstützen nur innen oben"
+ },
+ "03_Hutboden": {
+  "teile": {
+   "Hutboden": {
+    "tris": 770588,
+    "nonmanifold_edges": 0,
+    "volume_cm3": 57.0,
+    "bbox": [
+     -82.0,
+     -82.0,
+     0.0,
+     82.0,
+     82.0,
+     36.0
+    ]
+   }
+  },
+  "groesse_mm": [
+   164.0,
+   164.0,
+   36.0
+  ],
+  "passt_A1mini": true,
+  "hinweis": "creme oder weiß transluzent, Lamellen nach unten, ohne Stützen"
+ },
+ "04_Joch": {
+  "teile": {
+   "Joch": {
+    "tris": 334256,
+    "nonmanifold_edges": 0,
+    "volume_cm3": 21.8,
+    "bbox": [
+     -41.0,
+     -41.0,
+     0.0,
+     41.0,
+     41.0,
+     37.5
+    ]
+   }
+  },
+  "groesse_mm": [
+   82.0,
+   82.0,
+   37.5
+  ],
+  "passt_A1mini": true,
+  "hinweis": "PETG, Brücke nach unten, ohne Stützen"
+ },
+ "05_Drehteller": {
+  "teile": {
+   "Drehteller": {
+    "tris": 168156,
+    "nonmanifold_edges": 0,
+    "volume_cm3": 12.4,
+    "bbox": [
+     -24.0,
+     -24.0,
+     0.0,
+     24.0,
+     24.0,
+     23.7
+    ]
+   }
+  },
+  "groesse_mm": [
+   48.0,
+   48.0,
+   23.7
+  ],
+  "passt_A1mini": true,
+  "hinweis": "PETG, ohne Stützen (Horn-Tasche unten)"
+ },
+ "06_Bodenplatte": {
+  "teile": {
+   "Bodenplatte": {
+    "tris": 284632,
+    "nonmanifold_edges": 2,
+    "volume_cm3": 36.8,
+    "bbox": [
+     -55.8,
+     -55.7,
+     0.0,
+     55.8,
+     55.7,
+     44.6
+    ]
+   }
+  },
+  "groesse_mm": [
+   111.6,
+   111.4,
+   44.6
+  ],
+  "passt_A1mini": true,
+  "hinweis": "PETG, ohne Stützen"
+ },
+ "bewegung": [
+  {
+   "neigen": -12.0,
+   "drehen": -30,
+   "abstand_stiel_mm": 2.53,
+   "abstand_drehteller_mm": 0.6
+  },
+  {
+   "neigen": -12.0,
+   "drehen": 0,
+   "abstand_stiel_mm": 2.52,
+   "abstand_drehteller_mm": 0.6
+  },
+  {
+   "neigen": -12.0,
+   "drehen": 30,
+   "abstand_stiel_mm": 2.49,
+   "abstand_drehteller_mm": 0.6
+  },
+  {
+   "neigen": -6,
+   "drehen": -30,
+   "abstand_stiel_mm": 23.54,
+   "abstand_drehteller_mm": 0.6
+  },
+  {
+   "neigen": -6,
+   "drehen": 0,
+   "abstand_stiel_mm": 23.55,
+   "abstand_drehteller_mm": 0.6
+  },
+  {
+   "neigen": -6,
+   "drehen": 30,
+   "abstand_stiel_mm": 23.5,
+   "abstand_drehteller_mm": 0.6
+  },
+  {
+   "neigen": 0,
+   "drehen": -30,
+   "abstand_stiel_mm": 29.6,
+   "abstand_drehteller_mm": 0.6
+  },
+  {
+   "neigen": 0,
+   "drehen": 0,
+   "abstand_stiel_mm": 29.57,
+   "abstand_drehteller_mm": 0.6
+  },
+  {
+   "neigen": 0,
+   "drehen": 30,
+   "abstand_stiel_mm": 29.59,
+   "abstand_drehteller_mm": 0.6
+  },
+  {
+   "neigen": 6,
+   "drehen": -30,
+   "abstand_stiel_mm": 23.65,
+   "abstand_drehteller_mm": 0.6
+  },
+  {
+   "neigen": 6,
+   "drehen": 0,
+   "abstand_stiel_mm": 24.1,
+   "abstand_drehteller_mm": 0.6
+  },
+  {
+   "neigen": 6,
+   "drehen": 30,
+   "abstand_stiel_mm": 23.93,
+   "abstand_drehteller_mm": 0.6
+  },
+  {
+   "neigen": 12.0,
+   "drehen": -30,
+   "abstand_stiel_mm": 2.47,
+   "abstand_drehteller_mm": 0.6
+  },
+  {
+   "neigen": 12.0,
+   "drehen": 0,
+   "abstand_stiel_mm": 2.45,
+   "abstand_drehteller_mm": 0.6
+  },
+  {
+   "neigen": 12.0,
+   "drehen": 30,
+   "abstand_stiel_mm": 2.47,
+   "abstand_drehteller_mm": 0.6
+  },
+  {
+   "neigen": "Teller",
+   "drehen": -30,
+   "abstand_stiel_mm": 99.0,
+   "abstand_drehteller_mm": null
+  },
+  {
+   "neigen": "Teller",
+   "drehen": 0,
+   "abstand_stiel_mm": 99.0,
+   "abstand_drehteller_mm": null
+  },
+  {
+   "neigen": "Teller",
+   "drehen": 30,
+   "abstand_stiel_mm": 99.0,
+   "abstand_drehteller_mm": null
+  }
+ ]
+}

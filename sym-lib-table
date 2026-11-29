@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "PilzBot")(type "KiCad")(uri "${KIPRJMOD}/PilzBot.kicad_sym")(options "")(descr ""))
+)

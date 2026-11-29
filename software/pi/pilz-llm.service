@@ -1,0 +1,15 @@
+[Unit]
+Description=PilzBot Sprachmodell (llama.cpp server)
+After=network.target
+
+[Service]
+User=__USER__
+WorkingDirectory=__DIR__
+# Mit eigenem LoRA-Adapter zusätzlich:  --lora __DIR__/models/pilz-lora.gguf
+ExecStart=__DIR__/llama.cpp/build/bin/llama-server -m __DIR__/models/pilz.gguf \
+  --host 127.0.0.1 --port 8080 -c 4096 -t 4 --no-webui
+Restart=always
+Nice=-5
+
+[Install]
+WantedBy=multi-user.target
